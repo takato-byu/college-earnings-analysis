@@ -1,0 +1,35 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and editor
+.vscode/
+.idea/
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local data files
+data/raw/
+data/processed/
+
+# Keep the data directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
